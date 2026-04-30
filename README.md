@@ -2,3 +2,4 @@
 
 Alumno: Dante Ibarra
 Curso: INF20125
+Waja cambio de tralalerito hecho en el remoto 
