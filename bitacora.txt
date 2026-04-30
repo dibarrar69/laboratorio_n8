@@ -1,3 +1,4 @@
 Primer repositorio del curso
 Tranajo utilizando git por SSH
 este archivo se usara para practicar cambios y commits
+ahora el repo local esta joya sincronizado con el remoto
